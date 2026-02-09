@@ -1,0 +1,287 @@
+{
+  "portfolio": {
+    "personal": {
+      "fullName": "Ramesh Bala P.R",
+      "title": "Software Developer",
+      "tagline": "BE CSE Graduate",
+      "description": "Crafting elegant solutions for complex business challenges. Passionate about clean code, innovation, and continuous learning in the corporate IT landscape.",
+      "location": "Chennai, Tamil Nadu, India",
+      "email": "ramesh.balap@email.com",
+      "phone": "+91 98765 43210",
+      "socialLinks": {
+        "github": "https://github.com",
+        "linkedin": "https://linkedin.com",
+        "portfolio": "https://portfolio.com"
+      }
+    },
+    "design": {
+      "colors": {
+        "primary": "#0066CC",
+        "primaryDark": "#004A99",
+        "primaryLight": "#3385D6",
+        "accent": "#00D9FF",
+        "accentDark": "#00B8CC",
+        "textDark": "#0F1419",
+        "textLight": "#6B7280",
+        "backgroundLight": "#F9FAFB",
+        "backgroundWhite": "#FFFFFF",
+        "borderColor": "#E5E7EB"
+      },
+      "fonts": {
+        "primary": "Poppins",
+        "secondary": "Inter",
+        "googleFontsUrl": "https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+      },
+      "spacing": {
+        "xs": "0.5rem",
+        "sm": "0.75rem",
+        "md": "1rem",
+        "lg": "1.5rem",
+        "xl": "2rem",
+        "2xl": "3rem",
+        "3xl": "4rem",
+        "4xl": "6rem"
+      },
+      "animations": {
+        "enabled": true,
+        "transitionFast": "0.2s ease",
+        "transitionBase": "0.3s ease",
+        "transitionSlow": "0.5s ease"
+      }
+    },
+    "sections": {
+      "navigation": {
+        "enabled": true,
+        "sticky": true,
+        "items": [
+          "Home",
+          "About",
+          "Skills",
+          "Experience",
+          "Projects",
+          "Certifications",
+          "Education",
+          "Contact"
+        ]
+      },
+      "hero": {
+        "enabled": true,
+        "showScrollIndicator": true,
+        "buttons": {
+          "primary": {
+            "text": "View Projects",
+            "link": "#projects"
+          },
+          "secondary": {
+            "text": "Contact Me",
+            "link": "#contact"
+          }
+        }
+      },
+      "about": {
+        "enabled": true,
+        "showHighlights": true,
+        "highlights": [
+          {
+            "number": 2,
+            "label": "Years Technical Exposure"
+          },
+          {
+            "number": 8,
+            "label": "Core Technologies"
+          },
+          {
+            "number": 5,
+            "label": "Certifications"
+          }
+        ]
+      },
+      "skills": {
+        "enabled": true,
+        "categories": [
+          {
+            "title": "Programming Languages",
+            "skills": [
+              "Python",
+              "C#",
+              "COBOL",
+              "JavaScript"
+            ]
+          },
+          {
+            "title": "Frontend Development",
+            "skills": [
+              "HTML5",
+              "CSS3",
+              "Responsive Design",
+              "Flexbox/Grid"
+            ]
+          },
+          {
+            "title": "Backend & Frameworks",
+            "skills": [
+              "ASP.NET MVC",
+              ".NET Framework",
+              "RESTful APIs",
+              "JCL"
+            ]
+          },
+          {
+            "title": "Database & Data",
+            "skills": [
+              "SQL",
+              "MS SQL Server",
+              "Query Optimization",
+              "Database Design"
+            ]
+          },
+          {
+            "title": "Mainframe Technologies",
+            "skills": [
+              "COBOL",
+              "JCL",
+              "Mainframe Systems",
+              "Legacy Integration"
+            ]
+          },
+          {
+            "title": "Tools & Platforms",
+            "skills": [
+              "Git",
+              "VS Code",
+              "Visual Studio",
+              "Agile/Scrum"
+            ]
+          }
+        ]
+      },
+      "experience": {
+        "enabled": true,
+        "timeline": [
+          {
+            "title": "Web Developer Intern",
+            "company": "Webgapp",
+            "date": "June 2023 – July 2023",
+            "location": "Chennai, Tamil Nadu",
+            "details": [
+              "Developed responsive web interfaces using HTML5, CSS3, and JavaScript",
+              "Collaborated with senior developers to implement frontend features and optimize user experience",
+              "Participated in code reviews and contributed to best practices discussions",
+              "Debugged and resolved UI/UX issues across multiple browsers and devices",
+              "Worked with design tools to convert wireframes and mockups into functional web pages"
+            ],
+            "technologies": [
+              "HTML5",
+              "CSS3",
+              "JavaScript",
+              "Responsive Design"
+            ]
+          }
+        ]
+      },
+      "projects": {
+        "enabled": true,
+        "featured": [
+          {
+            "title": "E-Commerce Platform with AR Integration",
+            "description": "Final Year Project: A full-featured e-commerce platform with augmented reality product visualization.",
+            "technologies": [
+              "ASP.NET MVC",
+              "C#",
+              "SQL Server",
+              "AR Technology",
+              "JavaScript"
+            ]
+          },
+          {
+            "title": "Smart Bus Stop - Real-Time Tracking System",
+            "description": "IoT-based system for real-time bus tracking and passenger information display.",
+            "technologies": [
+              "Python",
+              "IoT",
+              "Real-Time Data",
+              "GPS Integration",
+              "Database"
+            ]
+          }
+        ]
+      },
+      "certifications": {
+        "enabled": true,
+        "list": [
+          {
+            "title": "Python Programming",
+            "issuer": "NPTEL",
+            "description": "Comprehensive Python course covering fundamentals, OOP, and practical applications",
+            "status": "Certified"
+          },
+          {
+            "title": "Mainframe Technology",
+            "issuer": "Professional Training",
+            "description": "COBOL programming and JCL scripting for mainframe systems",
+            "status": "Certified"
+          },
+          {
+            "title": "Full Stack Web Development",
+            "issuer": "Professional Development Program",
+            "description": "ASP.NET MVC, C#, MS SQL Server, and complete web application development",
+            "status": "Certified"
+          }
+        ]
+      },
+      "education": {
+        "enabled": true,
+        "timeline": [
+          {
+            "degree": "Bachelor of Engineering (B.E) in Computer Science & Engineering",
+            "institution": "Sethu Institute of Technology",
+            "date": "2019 – 2023",
+            "location": "Pulloor, Tamil Nadu",
+            "cgpa": "7.5+/10"
+          },
+          {
+            "degree": "Higher Secondary Certificate (HSC)",
+            "institution": "Government Higher Secondary School",
+            "date": "2017 – 2019",
+            "location": "Chennai, Tamil Nadu",
+            "percentage": "92%"
+          },
+          {
+            "degree": "Secondary School Leaving Certificate (SSLC)",
+            "institution": "Government School",
+            "date": "2015 – 2017",
+            "location": "Chennai, Tamil Nadu",
+            "percentage": "90%"
+          }
+        ]
+      },
+      "contact": {
+        "enabled": true,
+        "showForm": true,
+        "showSocialLinks": true,
+        "formAction": "https://formspree.io/f/YOUR_FORM_ID"
+      },
+      "footer": {
+        "enabled": true,
+        "copyright": "© 2024 Ramesh Bala P.R. All rights reserved.",
+        "tagline": "Building elegant solutions with clean code and innovative thinking."
+      }
+    },
+    "features": {
+      "smoothScroll": true,
+      "animations": true,
+      "mobileMenu": true,
+      "darkMode": false,
+      "analytics": false,
+      "printOptimization": true,
+      "accessibility": true
+    },
+    "metadata": {
+      "title": "Ramesh Bala P.R - Software Developer Portfolio",
+      "description": "Professional portfolio of Ramesh Bala P.R - Software Developer | BE CSE Graduate",
+      "keywords": "Software Developer, Portfolio, Web Developer, Corporate IT",
+      "author": "Ramesh Bala P.R",
+      "viewport": "width=device-width, initial-scale=1.0"
+    }
+  }
+}
